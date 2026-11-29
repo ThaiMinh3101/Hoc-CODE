@@ -48,14 +48,14 @@ void InterchangeSort(int a[], int n) {
 }
 
 void SelectionSort(int a[], int n) {
-    for (int i = 0; i < n - 1; i++) {
-        int minIdx = i;
+    for (int i = 0; i < n -1; i++) {
+        int min = i;
         for (int j = i + 1; j < n; j++) {
-            if (a[j] < a[minIdx])
-                minIdx = j;
+            if (a[min] > a[j]) {
+                min = j;
+            }
         }
-        if (minIdx != i)
-            HoanVi(a[i], a[minIdx]);
+        HoanVi(a[min], a[i]);
     }
 }
 
